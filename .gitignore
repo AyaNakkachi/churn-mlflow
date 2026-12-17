@@ -1,0 +1,27 @@
+.venv/\n__pycache__/\n*.pyc\nmlflow.db\nmlruns/\n.ipynb_checkpoints/\n
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+
+# SQLite temporary files
+mlflow.db-shm
+mlflow.db-wal
+
